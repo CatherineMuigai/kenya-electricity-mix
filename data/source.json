@@ -1,0 +1,17 @@
+{
+  "publisher": "Ember",
+  "dataset": "Yearly Electricity Data",
+  "dataset_url": "https://ember-energy.org/data/yearly-electricity-data/",
+  "download_url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "release_date_on_dataset_page": "2026-12-01",
+  "retrieved_on": "2026-12-09",
+  "country_iso3": "KEN",
+  "upstream_sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+  "snapshot_sha256": "1ab2aa9e6709b4799c2d13da6aa122d7d6ba87566e8507629395e9bbfa22e32e",
+  "snapshot_rows": 442,
+  "first_year": 2000,
+  "last_year": 2025,
+  "changes": "Filtered to KEN, selected eight columns and sorted by year and source."
+}

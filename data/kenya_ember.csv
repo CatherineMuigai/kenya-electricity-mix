@@ -1,0 +1,443 @@
+Area,ISO 3 code,Year,Area type,Electricity source,Is aggregated source,Generation (TWh),Share of generation (%)
+Kenya,KEN,2000,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Hydro,False,1.31,30.394
+Kenya,KEN,2000,Country or economy,Bioenergy,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Other renewables,False,0.43,9.977
+Kenya,KEN,2000,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2000,Country or economy,Other fossil,False,2.57,59.629
+Kenya,KEN,2000,Country or economy,Net imports,False,0.2,4.64
+Kenya,KEN,2000,Country or economy,Demand,True,4.51,104.64
+Kenya,KEN,2000,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2000,Country or economy,"Hydro, bioenergy and other renewables",True,1.74,40.371
+Kenya,KEN,2000,Country or economy,Renewables,True,1.74,40.371
+Kenya,KEN,2000,Country or economy,Clean,True,1.74,40.371
+Kenya,KEN,2000,Country or economy,Fossil,True,2.57,59.629
+Kenya,KEN,2000,Country or economy,Total generation,True,4.31,100.0
+Kenya,KEN,2001,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Hydro,False,2.38,49.48
+Kenya,KEN,2001,Country or economy,Bioenergy,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Other renewables,False,0.48,9.979
+Kenya,KEN,2001,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2001,Country or economy,Other fossil,False,1.95,40.541
+Kenya,KEN,2001,Country or economy,Net imports,False,0.17,3.534
+Kenya,KEN,2001,Country or economy,Demand,True,4.98,103.534
+Kenya,KEN,2001,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2001,Country or economy,"Hydro, bioenergy and other renewables",True,2.86,59.459
+Kenya,KEN,2001,Country or economy,Renewables,True,2.86,59.459
+Kenya,KEN,2001,Country or economy,Clean,True,2.86,59.459
+Kenya,KEN,2001,Country or economy,Fossil,True,1.95,40.541
+Kenya,KEN,2001,Country or economy,Total generation,True,4.81,100.0
+Kenya,KEN,2002,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2002,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2002,Country or economy,Hydro,False,3.09,60.0
+Kenya,KEN,2002,Country or economy,Bioenergy,False,0.47,9.126
+Kenya,KEN,2002,Country or economy,Other renewables,False,0.39,7.573
+Kenya,KEN,2002,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2002,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2002,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2002,Country or economy,Other fossil,False,1.2,23.301
+Kenya,KEN,2002,Country or economy,Net imports,False,0.22,4.272
+Kenya,KEN,2002,Country or economy,Demand,True,5.37,104.272
+Kenya,KEN,2002,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2002,Country or economy,"Hydro, bioenergy and other renewables",True,3.95,76.699
+Kenya,KEN,2002,Country or economy,Renewables,True,3.95,76.699
+Kenya,KEN,2002,Country or economy,Clean,True,3.95,76.699
+Kenya,KEN,2002,Country or economy,Fossil,True,1.2,23.301
+Kenya,KEN,2002,Country or economy,Total generation,True,5.15,100.0
+Kenya,KEN,2003,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2003,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2003,Country or economy,Hydro,False,3.23,58.942
+Kenya,KEN,2003,Country or economy,Bioenergy,False,0.47,8.577
+Kenya,KEN,2003,Country or economy,Other renewables,False,0.79,14.416
+Kenya,KEN,2003,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2003,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2003,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2003,Country or economy,Other fossil,False,0.99,18.066
+Kenya,KEN,2003,Country or economy,Net imports,False,0.19,3.467
+Kenya,KEN,2003,Country or economy,Demand,True,5.67,103.467
+Kenya,KEN,2003,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2003,Country or economy,"Hydro, bioenergy and other renewables",True,4.49,81.934
+Kenya,KEN,2003,Country or economy,Renewables,True,4.49,81.934
+Kenya,KEN,2003,Country or economy,Clean,True,4.49,81.934
+Kenya,KEN,2003,Country or economy,Fossil,True,0.99,18.066
+Kenya,KEN,2003,Country or economy,Total generation,True,5.48,100.0
+Kenya,KEN,2004,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2004,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2004,Country or economy,Hydro,False,2.84,46.104
+Kenya,KEN,2004,Country or economy,Bioenergy,False,0.47,7.63
+Kenya,KEN,2004,Country or economy,Other renewables,False,1.03,16.721
+Kenya,KEN,2004,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2004,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2004,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2004,Country or economy,Other fossil,False,1.82,29.545
+Kenya,KEN,2004,Country or economy,Net imports,False,0.16,2.597
+Kenya,KEN,2004,Country or economy,Demand,True,6.32,102.597
+Kenya,KEN,2004,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2004,Country or economy,"Hydro, bioenergy and other renewables",True,4.34,70.455
+Kenya,KEN,2004,Country or economy,Renewables,True,4.34,70.455
+Kenya,KEN,2004,Country or economy,Clean,True,4.34,70.455
+Kenya,KEN,2004,Country or economy,Fossil,True,1.82,29.545
+Kenya,KEN,2004,Country or economy,Total generation,True,6.16,100.0
+Kenya,KEN,2005,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Hydro,False,3.0,44.776
+Kenya,KEN,2005,Country or economy,Bioenergy,False,0.47,7.015
+Kenya,KEN,2005,Country or economy,Other renewables,False,1.0,14.925
+Kenya,KEN,2005,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Other fossil,False,2.23,33.284
+Kenya,KEN,2005,Country or economy,Net imports,False,0.0,0.0
+Kenya,KEN,2005,Country or economy,Demand,True,6.7,100.0
+Kenya,KEN,2005,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2005,Country or economy,"Hydro, bioenergy and other renewables",True,4.47,66.716
+Kenya,KEN,2005,Country or economy,Renewables,True,4.47,66.716
+Kenya,KEN,2005,Country or economy,Clean,True,4.47,66.716
+Kenya,KEN,2005,Country or economy,Fossil,True,2.23,33.284
+Kenya,KEN,2005,Country or economy,Total generation,True,6.7,100.0
+Kenya,KEN,2006,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2006,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2006,Country or economy,Hydro,False,3.24,43.142
+Kenya,KEN,2006,Country or economy,Bioenergy,False,0.47,6.258
+Kenya,KEN,2006,Country or economy,Other renewables,False,1.01,13.449
+Kenya,KEN,2006,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2006,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2006,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2006,Country or economy,Other fossil,False,2.79,37.15
+Kenya,KEN,2006,Country or economy,Net imports,False,-0.04,-0.533
+Kenya,KEN,2006,Country or economy,Demand,True,7.47,99.467
+Kenya,KEN,2006,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2006,Country or economy,"Hydro, bioenergy and other renewables",True,4.72,62.85
+Kenya,KEN,2006,Country or economy,Renewables,True,4.72,62.85
+Kenya,KEN,2006,Country or economy,Clean,True,4.72,62.85
+Kenya,KEN,2006,Country or economy,Fossil,True,2.79,37.15
+Kenya,KEN,2006,Country or economy,Total generation,True,7.51,100.0
+Kenya,KEN,2007,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2007,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2007,Country or economy,Hydro,False,3.45,51.724
+Kenya,KEN,2007,Country or economy,Bioenergy,False,0.47,7.046
+Kenya,KEN,2007,Country or economy,Other renewables,False,1.02,15.292
+Kenya,KEN,2007,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2007,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2007,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2007,Country or economy,Other fossil,False,1.73,25.937
+Kenya,KEN,2007,Country or economy,Net imports,False,-0.04,-0.6
+Kenya,KEN,2007,Country or economy,Demand,True,6.63,99.4
+Kenya,KEN,2007,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2007,Country or economy,"Hydro, bioenergy and other renewables",True,4.94,74.063
+Kenya,KEN,2007,Country or economy,Renewables,True,4.94,74.063
+Kenya,KEN,2007,Country or economy,Clean,True,4.94,74.063
+Kenya,KEN,2007,Country or economy,Fossil,True,1.73,25.937
+Kenya,KEN,2007,Country or economy,Total generation,True,6.67,100.0
+Kenya,KEN,2008,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2008,Country or economy,Wind,False,0.0,0.0
+Kenya,KEN,2008,Country or economy,Hydro,False,2.82,45.854
+Kenya,KEN,2008,Country or economy,Bioenergy,False,0.47,7.642
+Kenya,KEN,2008,Country or economy,Other renewables,False,1.18,19.187
+Kenya,KEN,2008,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2008,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2008,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2008,Country or economy,Other fossil,False,1.68,27.317
+Kenya,KEN,2008,Country or economy,Net imports,False,-0.02,-0.325
+Kenya,KEN,2008,Country or economy,Demand,True,6.13,99.675
+Kenya,KEN,2008,Country or economy,Wind and solar,True,0.0,0.0
+Kenya,KEN,2008,Country or economy,"Hydro, bioenergy and other renewables",True,4.47,72.683
+Kenya,KEN,2008,Country or economy,Renewables,True,4.47,72.683
+Kenya,KEN,2008,Country or economy,Clean,True,4.47,72.683
+Kenya,KEN,2008,Country or economy,Fossil,True,1.68,27.317
+Kenya,KEN,2008,Country or economy,Total generation,True,6.15,100.0
+Kenya,KEN,2009,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2009,Country or economy,Wind,False,0.01,0.153
+Kenya,KEN,2009,Country or economy,Hydro,False,2.15,32.824
+Kenya,KEN,2009,Country or economy,Bioenergy,False,0.47,7.176
+Kenya,KEN,2009,Country or economy,Other renewables,False,1.34,20.458
+Kenya,KEN,2009,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2009,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2009,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2009,Country or economy,Other fossil,False,2.58,39.389
+Kenya,KEN,2009,Country or economy,Net imports,False,0.01,0.153
+Kenya,KEN,2009,Country or economy,Demand,True,6.56,100.153
+Kenya,KEN,2009,Country or economy,Wind and solar,True,0.01,0.153
+Kenya,KEN,2009,Country or economy,"Hydro, bioenergy and other renewables",True,3.96,60.458
+Kenya,KEN,2009,Country or economy,Renewables,True,3.97,60.611
+Kenya,KEN,2009,Country or economy,Clean,True,3.97,60.611
+Kenya,KEN,2009,Country or economy,Fossil,True,2.58,39.389
+Kenya,KEN,2009,Country or economy,Total generation,True,6.55,100.0
+Kenya,KEN,2010,Country or economy,Solar,False,0.0,0.0
+Kenya,KEN,2010,Country or economy,Wind,False,0.02,0.279
+Kenya,KEN,2010,Country or economy,Hydro,False,3.39,47.346
+Kenya,KEN,2010,Country or economy,Bioenergy,False,0.47,6.564
+Kenya,KEN,2010,Country or economy,Other renewables,False,1.45,20.251
+Kenya,KEN,2010,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2010,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2010,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2010,Country or economy,Other fossil,False,1.83,25.559
+Kenya,KEN,2010,Country or economy,Net imports,False,0.0,0.0
+Kenya,KEN,2010,Country or economy,Demand,True,7.16,100.0
+Kenya,KEN,2010,Country or economy,Wind and solar,True,0.02,0.279
+Kenya,KEN,2010,Country or economy,"Hydro, bioenergy and other renewables",True,5.31,74.162
+Kenya,KEN,2010,Country or economy,Renewables,True,5.33,74.441
+Kenya,KEN,2010,Country or economy,Clean,True,5.33,74.441
+Kenya,KEN,2010,Country or economy,Fossil,True,1.83,25.559
+Kenya,KEN,2010,Country or economy,Total generation,True,7.16,100.0
+Kenya,KEN,2011,Country or economy,Solar,False,0.01,0.128
+Kenya,KEN,2011,Country or economy,Wind,False,0.02,0.255
+Kenya,KEN,2011,Country or economy,Hydro,False,3.42,43.678
+Kenya,KEN,2011,Country or economy,Bioenergy,False,0.47,6.003
+Kenya,KEN,2011,Country or economy,Other renewables,False,1.5,19.157
+Kenya,KEN,2011,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2011,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2011,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2011,Country or economy,Other fossil,False,2.41,30.779
+Kenya,KEN,2011,Country or economy,Net imports,False,0.0,0.0
+Kenya,KEN,2011,Country or economy,Demand,True,7.83,100.0
+Kenya,KEN,2011,Country or economy,Wind and solar,True,0.03,0.383
+Kenya,KEN,2011,Country or economy,"Hydro, bioenergy and other renewables",True,5.39,68.838
+Kenya,KEN,2011,Country or economy,Renewables,True,5.42,69.221
+Kenya,KEN,2011,Country or economy,Clean,True,5.42,69.221
+Kenya,KEN,2011,Country or economy,Fossil,True,2.41,30.779
+Kenya,KEN,2011,Country or economy,Total generation,True,7.83,100.0
+Kenya,KEN,2012,Country or economy,Solar,False,0.01,0.122
+Kenya,KEN,2012,Country or economy,Wind,False,0.01,0.122
+Kenya,KEN,2012,Country or economy,Hydro,False,4.26,52.142
+Kenya,KEN,2012,Country or economy,Bioenergy,False,0.47,5.753
+Kenya,KEN,2012,Country or economy,Other renewables,False,1.58,19.339
+Kenya,KEN,2012,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2012,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2012,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2012,Country or economy,Other fossil,False,1.84,22.521
+Kenya,KEN,2012,Country or economy,Net imports,False,0.01,0.122
+Kenya,KEN,2012,Country or economy,Demand,True,8.18,100.122
+Kenya,KEN,2012,Country or economy,Wind and solar,True,0.02,0.245
+Kenya,KEN,2012,Country or economy,"Hydro, bioenergy and other renewables",True,6.31,77.234
+Kenya,KEN,2012,Country or economy,Renewables,True,6.33,77.479
+Kenya,KEN,2012,Country or economy,Clean,True,6.33,77.479
+Kenya,KEN,2012,Country or economy,Fossil,True,1.84,22.521
+Kenya,KEN,2012,Country or economy,Total generation,True,8.17,100.0
+Kenya,KEN,2013,Country or economy,Solar,False,0.03,0.371
+Kenya,KEN,2013,Country or economy,Wind,False,0.01,0.124
+Kenya,KEN,2013,Country or economy,Hydro,False,3.91,48.391
+Kenya,KEN,2013,Country or economy,Bioenergy,False,0.47,5.817
+Kenya,KEN,2013,Country or economy,Other renewables,False,1.91,23.639
+Kenya,KEN,2013,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2013,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2013,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2013,Country or economy,Other fossil,False,1.75,21.658
+Kenya,KEN,2013,Country or economy,Net imports,False,0.0,0.0
+Kenya,KEN,2013,Country or economy,Demand,True,8.08,100.0
+Kenya,KEN,2013,Country or economy,Wind and solar,True,0.04,0.495
+Kenya,KEN,2013,Country or economy,"Hydro, bioenergy and other renewables",True,6.29,77.847
+Kenya,KEN,2013,Country or economy,Renewables,True,6.33,78.342
+Kenya,KEN,2013,Country or economy,Clean,True,6.33,78.342
+Kenya,KEN,2013,Country or economy,Fossil,True,1.75,21.658
+Kenya,KEN,2013,Country or economy,Total generation,True,8.08,100.0
+Kenya,KEN,2014,Country or economy,Solar,False,0.05,0.543
+Kenya,KEN,2014,Country or economy,Wind,False,0.02,0.217
+Kenya,KEN,2014,Country or economy,Hydro,False,3.28,35.652
+Kenya,KEN,2014,Country or economy,Bioenergy,False,0.47,5.109
+Kenya,KEN,2014,Country or economy,Other renewables,False,3.21,34.891
+Kenya,KEN,2014,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2014,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2014,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2014,Country or economy,Other fossil,False,2.17,23.587
+Kenya,KEN,2014,Country or economy,Net imports,False,0.13,1.413
+Kenya,KEN,2014,Country or economy,Demand,True,9.33,101.413
+Kenya,KEN,2014,Country or economy,Wind and solar,True,0.07,0.761
+Kenya,KEN,2014,Country or economy,"Hydro, bioenergy and other renewables",True,6.96,75.652
+Kenya,KEN,2014,Country or economy,Renewables,True,7.03,76.413
+Kenya,KEN,2014,Country or economy,Clean,True,7.03,76.413
+Kenya,KEN,2014,Country or economy,Fossil,True,2.17,23.587
+Kenya,KEN,2014,Country or economy,Total generation,True,9.2,100.0
+Kenya,KEN,2015,Country or economy,Solar,False,0.05,0.51
+Kenya,KEN,2015,Country or economy,Wind,False,0.06,0.612
+Kenya,KEN,2015,Country or economy,Hydro,False,3.75,38.226
+Kenya,KEN,2015,Country or economy,Bioenergy,False,0.47,4.791
+Kenya,KEN,2015,Country or economy,Other renewables,False,4.48,45.668
+Kenya,KEN,2015,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2015,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2015,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2015,Country or economy,Other fossil,False,1.0,10.194
+Kenya,KEN,2015,Country or economy,Net imports,False,0.01,0.102
+Kenya,KEN,2015,Country or economy,Demand,True,9.82,100.102
+Kenya,KEN,2015,Country or economy,Wind and solar,True,0.11,1.121
+Kenya,KEN,2015,Country or economy,"Hydro, bioenergy and other renewables",True,8.7,88.685
+Kenya,KEN,2015,Country or economy,Renewables,True,8.81,89.806
+Kenya,KEN,2015,Country or economy,Clean,True,8.81,89.806
+Kenya,KEN,2015,Country or economy,Fossil,True,1.0,10.194
+Kenya,KEN,2015,Country or economy,Total generation,True,9.81,100.0
+Kenya,KEN,2016,Country or economy,Solar,False,0.06,0.62
+Kenya,KEN,2016,Country or economy,Wind,False,0.06,0.62
+Kenya,KEN,2016,Country or economy,Hydro,False,3.31,34.194
+Kenya,KEN,2016,Country or economy,Bioenergy,False,0.52,5.372
+Kenya,KEN,2016,Country or economy,Other renewables,False,4.69,48.45
+Kenya,KEN,2016,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2016,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2016,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2016,Country or economy,Other fossil,False,1.04,10.744
+Kenya,KEN,2016,Country or economy,Net imports,False,0.05,0.517
+Kenya,KEN,2016,Country or economy,Demand,True,9.73,100.517
+Kenya,KEN,2016,Country or economy,Wind and solar,True,0.12,1.24
+Kenya,KEN,2016,Country or economy,"Hydro, bioenergy and other renewables",True,8.52,88.017
+Kenya,KEN,2016,Country or economy,Renewables,True,8.64,89.256
+Kenya,KEN,2016,Country or economy,Clean,True,8.64,89.256
+Kenya,KEN,2016,Country or economy,Fossil,True,1.04,10.744
+Kenya,KEN,2016,Country or economy,Total generation,True,9.68,100.0
+Kenya,KEN,2017,Country or economy,Solar,False,0.07,0.646
+Kenya,KEN,2017,Country or economy,Wind,False,0.06,0.554
+Kenya,KEN,2017,Country or economy,Hydro,False,3.17,29.271
+Kenya,KEN,2017,Country or economy,Bioenergy,False,0.7,6.464
+Kenya,KEN,2017,Country or economy,Other renewables,False,4.76,43.952
+Kenya,KEN,2017,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2017,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2017,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2017,Country or economy,Other fossil,False,2.07,19.114
+Kenya,KEN,2017,Country or economy,Net imports,False,0.22,2.031
+Kenya,KEN,2017,Country or economy,Demand,True,11.05,102.031
+Kenya,KEN,2017,Country or economy,Wind and solar,True,0.13,1.2
+Kenya,KEN,2017,Country or economy,"Hydro, bioenergy and other renewables",True,8.63,79.686
+Kenya,KEN,2017,Country or economy,Renewables,True,8.76,80.886
+Kenya,KEN,2017,Country or economy,Clean,True,8.76,80.886
+Kenya,KEN,2017,Country or economy,Fossil,True,2.07,19.114
+Kenya,KEN,2017,Country or economy,Total generation,True,10.83,100.0
+Kenya,KEN,2018,Country or economy,Solar,False,0.09,0.796
+Kenya,KEN,2018,Country or economy,Wind,False,0.38,3.363
+Kenya,KEN,2018,Country or economy,Hydro,False,3.99,35.31
+Kenya,KEN,2018,Country or economy,Bioenergy,False,0.16,1.416
+Kenya,KEN,2018,Country or economy,Other renewables,False,5.13,45.398
+Kenya,KEN,2018,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2018,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2018,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2018,Country or economy,Other fossil,False,1.55,13.717
+Kenya,KEN,2018,Country or economy,Net imports,False,0.09,0.796
+Kenya,KEN,2018,Country or economy,Demand,True,11.39,100.796
+Kenya,KEN,2018,Country or economy,Wind and solar,True,0.47,4.159
+Kenya,KEN,2018,Country or economy,"Hydro, bioenergy and other renewables",True,9.28,82.124
+Kenya,KEN,2018,Country or economy,Renewables,True,9.75,86.283
+Kenya,KEN,2018,Country or economy,Clean,True,9.75,86.283
+Kenya,KEN,2018,Country or economy,Fossil,True,1.55,13.717
+Kenya,KEN,2018,Country or economy,Total generation,True,11.3,100.0
+Kenya,KEN,2019,Country or economy,Solar,False,0.339,2.871
+Kenya,KEN,2019,Country or economy,Wind,False,1.56,13.211
+Kenya,KEN,2019,Country or economy,Hydro,False,3.21,27.183
+Kenya,KEN,2019,Country or economy,Bioenergy,False,0.15,1.27
+Kenya,KEN,2019,Country or economy,Other renewables,False,5.24,44.374
+Kenya,KEN,2019,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2019,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2019,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2019,Country or economy,Other fossil,False,1.31,11.093
+Kenya,KEN,2019,Country or economy,Net imports,False,0.2,1.694
+Kenya,KEN,2019,Country or economy,Demand,True,12.009,101.696
+Kenya,KEN,2019,Country or economy,Wind and solar,True,1.899,16.081
+Kenya,KEN,2019,Country or economy,"Hydro, bioenergy and other renewables",True,8.6,72.827
+Kenya,KEN,2019,Country or economy,Renewables,True,10.499,88.909
+Kenya,KEN,2019,Country or economy,Clean,True,10.499,88.909
+Kenya,KEN,2019,Country or economy,Fossil,True,1.31,11.093
+Kenya,KEN,2019,Country or economy,Total generation,True,11.809,100.002
+Kenya,KEN,2020,Country or economy,Solar,False,0.484,4.009
+Kenya,KEN,2020,Country or economy,Wind,False,1.33,11.016
+Kenya,KEN,2020,Country or economy,Hydro,False,4.23,35.035
+Kenya,KEN,2020,Country or economy,Bioenergy,False,0.22,1.822
+Kenya,KEN,2020,Country or economy,Other renewables,False,5.06,41.91
+Kenya,KEN,2020,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2020,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2020,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2020,Country or economy,Other fossil,False,0.75,6.212
+Kenya,KEN,2020,Country or economy,Net imports,False,0.12,0.994
+Kenya,KEN,2020,Country or economy,Demand,True,12.194,100.997
+Kenya,KEN,2020,Country or economy,Wind and solar,True,1.814,15.025
+Kenya,KEN,2020,Country or economy,"Hydro, bioenergy and other renewables",True,9.51,78.767
+Kenya,KEN,2020,Country or economy,Renewables,True,11.324,93.791
+Kenya,KEN,2020,Country or economy,Clean,True,11.324,93.791
+Kenya,KEN,2020,Country or economy,Fossil,True,0.75,6.212
+Kenya,KEN,2020,Country or economy,Total generation,True,12.074,100.003
+Kenya,KEN,2021,Country or economy,Solar,False,0.688,5.334
+Kenya,KEN,2021,Country or economy,Wind,False,1.99,15.428
+Kenya,KEN,2021,Country or economy,Hydro,False,3.67,28.453
+Kenya,KEN,2021,Country or economy,Bioenergy,False,0.25,1.938
+Kenya,KEN,2021,Country or economy,Other renewables,False,5.04,39.074
+Kenya,KEN,2021,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2021,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2021,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2021,Country or economy,Other fossil,False,1.26,9.769
+Kenya,KEN,2021,Country or economy,Net imports,False,0.27,2.093
+Kenya,KEN,2021,Country or economy,Demand,True,13.168,102.09
+Kenya,KEN,2021,Country or economy,Wind and solar,True,2.678,20.762
+Kenya,KEN,2021,Country or economy,"Hydro, bioenergy and other renewables",True,8.96,69.466
+Kenya,KEN,2021,Country or economy,Renewables,True,11.638,90.228
+Kenya,KEN,2021,Country or economy,Clean,True,11.638,90.228
+Kenya,KEN,2021,Country or economy,Fossil,True,1.26,9.769
+Kenya,KEN,2021,Country or economy,Total generation,True,12.898,99.996
+Kenya,KEN,2022,Country or economy,Solar,False,1.029,7.584
+Kenya,KEN,2022,Country or economy,Wind,False,2.14,15.772
+Kenya,KEN,2022,Country or economy,Hydro,False,3.04,22.404
+Kenya,KEN,2022,Country or economy,Bioenergy,False,0.26,1.916
+Kenya,KEN,2022,Country or economy,Other renewables,False,5.52,40.682
+Kenya,KEN,2022,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2022,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2022,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2022,Country or economy,Other fossil,False,1.58,11.644
+Kenya,KEN,2022,Country or economy,Net imports,False,0.3,2.211
+Kenya,KEN,2022,Country or economy,Demand,True,13.869,102.213
+Kenya,KEN,2022,Country or economy,Wind and solar,True,3.169,23.355
+Kenya,KEN,2022,Country or economy,"Hydro, bioenergy and other renewables",True,8.82,65.003
+Kenya,KEN,2022,Country or economy,Renewables,True,11.989,88.358
+Kenya,KEN,2022,Country or economy,Clean,True,11.989,88.358
+Kenya,KEN,2022,Country or economy,Fossil,True,1.58,11.644
+Kenya,KEN,2022,Country or economy,Total generation,True,13.569,100.002
+Kenya,KEN,2023,Country or economy,Solar,False,1.334,9.842
+Kenya,KEN,2023,Country or economy,Wind,False,2.01,14.829
+Kenya,KEN,2023,Country or economy,Hydro,False,2.67,19.699
+Kenya,KEN,2023,Country or economy,Bioenergy,False,0.2,1.476
+Kenya,KEN,2023,Country or economy,Other renewables,False,6.03,44.488
+Kenya,KEN,2023,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2023,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2023,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2023,Country or economy,Other fossil,False,1.31,9.665
+Kenya,KEN,2023,Country or economy,Net imports,False,0.89,6.566
+Kenya,KEN,2023,Country or economy,Demand,True,14.444,106.565
+Kenya,KEN,2023,Country or economy,Wind and solar,True,3.344,24.671
+Kenya,KEN,2023,Country or economy,"Hydro, bioenergy and other renewables",True,8.9,65.663
+Kenya,KEN,2023,Country or economy,Renewables,True,12.244,90.334
+Kenya,KEN,2023,Country or economy,Clean,True,12.244,90.334
+Kenya,KEN,2023,Country or economy,Fossil,True,1.31,9.665
+Kenya,KEN,2023,Country or economy,Total generation,True,13.554,99.999
+Kenya,KEN,2024,Country or economy,Solar,False,1.529,10.822
+Kenya,KEN,2024,Country or economy,Wind,False,2.17,15.358
+Kenya,KEN,2024,Country or economy,Hydro,False,3.1,21.94
+Kenya,KEN,2024,Country or economy,Bioenergy,False,0.2,1.416
+Kenya,KEN,2024,Country or economy,Other renewables,False,6.0,42.465
+Kenya,KEN,2024,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2024,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2024,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2024,Country or economy,Other fossil,False,1.13,7.998
+Kenya,KEN,2024,Country or economy,Net imports,False,1.49,10.546
+Kenya,KEN,2024,Country or economy,Demand,True,15.619,110.544
+Kenya,KEN,2024,Country or economy,Wind and solar,True,3.699,26.18
+Kenya,KEN,2024,Country or economy,"Hydro, bioenergy and other renewables",True,9.3,65.821
+Kenya,KEN,2024,Country or economy,Renewables,True,12.999,92.001
+Kenya,KEN,2024,Country or economy,Clean,True,12.999,92.001
+Kenya,KEN,2024,Country or economy,Fossil,True,1.13,7.998
+Kenya,KEN,2024,Country or economy,Total generation,True,14.129,99.998
+Kenya,KEN,2025,Country or economy,Solar,False,1.928,12.598
+Kenya,KEN,2025,Country or economy,Wind,False,2.321,15.166
+Kenya,KEN,2025,Country or economy,Hydro,False,2.932,19.159
+Kenya,KEN,2025,Country or economy,Bioenergy,False,0.283,1.849
+Kenya,KEN,2025,Country or economy,Other renewables,False,6.442,42.095
+Kenya,KEN,2025,Country or economy,Nuclear,False,0.0,0.0
+Kenya,KEN,2025,Country or economy,Coal,False,0.0,0.0
+Kenya,KEN,2025,Country or economy,Gas,False,0.0,0.0
+Kenya,KEN,2025,Country or economy,Other fossil,False,1.398,9.135
+Kenya,KEN,2025,Country or economy,Net imports,False,1.524,9.959
+Kenya,KEN,2025,Country or economy,Demand,True,16.828,109.962
+Kenya,KEN,2025,Country or economy,Wind and solar,True,4.25,27.771
+Kenya,KEN,2025,Country or economy,"Hydro, bioenergy and other renewables",True,9.656,63.097
+Kenya,KEN,2025,Country or economy,Renewables,True,13.905,90.862
+Kenya,KEN,2025,Country or economy,Clean,True,13.905,90.862
+Kenya,KEN,2025,Country or economy,Fossil,True,1.398,9.135
+Kenya,KEN,2025,Country or economy,Total generation,True,15.303,99.997

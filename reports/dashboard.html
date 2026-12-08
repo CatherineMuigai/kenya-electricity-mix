@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenya electricity mix</title>
+<style>
+:root{color-scheme:light;--ink:#18342d;--muted:#526960;--deep:#123a32;--green:#21765f;--orange:#a24b30;--paper:#f4f6f0;--line:#dbe4da;--white:#fff;--warm:#ffedc6;--radius:17px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header>div{max-width:1136px;margin:auto;padding-left:34px;padding-right:34px}
+header{background:var(--deep);color:white;padding:29px 0 57px}
+header .source{margin:0 0 14px;color:#b9dec9;font-size:13px;letter-spacing:.035em}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.4rem,6vw,4.05rem);line-height:1.02;letter-spacing:-.055em;margin-bottom:15px}
+header p:last-child{max-width:610px;color:#dcebe0;margin-bottom:0}
+.controls{margin-top:-27px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:17px 21px;display:flex;gap:17px;align-items:end;box-shadow:0 8px 25px #18342d09}
+label{display:block;font-size:13px;font-weight:650;margin-bottom:5px}
+select{font:inherit;color:var(--ink);background:var(--paper);padding:8px 26px 8px 11px;border:1px solid #b7cbbd;border-radius:8px;width:116px}
+:focus-visible{outline:3px solid #147254;outline-offset:4px}
+#window{margin:0 0 7px auto;color:var(--muted);font-size:13px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:15px 0}
+.metric,.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px 21px;min-width:0}
+.metric p{margin-bottom:3px;color:var(--muted);font-size:13px}
+.metric strong{display:block;font-size:clamp(1.37rem,3vw,2.1rem);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.metric small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.grid{display:grid;grid-template-columns:1.17fr 1fr;gap:15px}
+.panel h2{font-size:1.22rem;letter-spacing:-.019em;margin-bottom:3px}
+.subtle{color:var(--muted);font-size:13px;margin-bottom:11px}
+.chart{width:100%;overflow:auto}
+.chart svg{display:block;width:100%;height:auto;min-width:290px}
+.legend{display:flex;flex-wrap:wrap;gap:15px;color:var(--muted);font-size:12px;margin-top:5px}
+.swatch{display:inline-block;width:13px;height:3px;border-radius:3px;vertical-align:middle;margin-right:5px;background:var(--green)}
+.swatch.demand{background:#9e553a}
+#balance{margin-top:19px;border-top:1px solid var(--line);padding-top:14px}
+#balance p{margin-bottom:8px}
+#balance strong{font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.stats div{padding:10px 12px;background:var(--paper);border-radius:9px}
+.stats span{color:var(--muted);font-size:12px;display:block}
+.stats strong{font-size:1.09rem}
+details{margin:15px 0 0;border:1px solid var(--line);background:var(--white);border-radius:var(--radius);padding:14px 19px}
+summary{cursor:pointer;font-weight:650}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:8px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:7px 5px}
+th:first-child,td:first-child{text-align:left}
+footer{padding:19px 2px 26px;color:var(--muted);font-size:12.5px}
+footer a{color:#175c4a}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}main,header>div{padding-left:18px;padding-right:18px}.panel{padding:16px}}
+@media(max-width:440px){.controls{flex-wrap:wrap}.controls label{font-size:12px}#window{margin:0;width:100%}.metric{padding:11px 13px}.metric p,.metric small{font-size:11px}}
+@media(max-width:480px){#trend svg text{font-size:15px}#changes svg text{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div>
+<p class="source" id="source"></p>
+<h1>Kenya electricity mix</h1>
+<p>See what covered growth in electricity demand and which domestic power sources gained or lost ground.</p>
+</div></header>
+<main>
+ <section class="controls" aria-label="Comparison controls">
+  <div><label for="from">From year</label><select id="from"></select></div>
+  <div><label for="to">To year</label><select id="to"></select></div>
+  <p id="window" aria-live="polite"></p>
+ </section>
+ <noscript><p>Turn on JavaScript to use the year selectors. The accompanying brief and annual CSV also contain the results.</p></noscript>
+ <section class="metrics" id="metrics" aria-label="End-year indicators"></section>
+ <div class="grid">
+  <section class="panel">
+   <h2>Domestic generation and demand</h2>
+   <p class="subtle">Calendar-year totals in terawatt-hours (TWh)</p>
+   <div class="chart" id="trend"></div>
+   <div class="legend"><span><i class="swatch demand"></i>Implied demand</span><span><i class="swatch"></i>Domestic generation</span><span><i class="swatch" style="background:#d4e7ca"></i>Selected years</span></div>
+   <div id="balance" aria-live="polite"></div>
+  </section>
+  <section class="panel">
+   <h2>What changed in generation</h2>
+   <p class="subtle">Change by domestic source in TWh, end year minus start year</p>
+   <div class="chart" id="changes"></div>
+   <p class="subtle" id="driver" aria-live="polite"></p>
+  </section>
+ </div>
+ <details>
+  <summary>See exact source values and changes</summary>
+  <div id="values"></div>
+ </details>
+ <footer>
+  Calculations use Ember's published values. Net imports are imports minus exports. Ember's implied demand combines domestic generation with net imports.
+  Annual energy totals cannot show the timing or frequency of outages.
+  <a href="https://ember-energy.org/data/yearly-electricity-data/">Ember Yearly Electricity Data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+ </footer>
+</main>
+<script id="snapshot" type="application/json">{"from":2020,"to":2025,"release":"2026-12-01","fuels":["Solar","Wind","Hydro","Bioenergy","Other renewables","Nuclear","Coal","Gas","Other fossil"],"years":[{"year":2000,"domestic":4310,"demand":4510,"imports":200,"renewableShare":40.37122969837587,"importShare":4.434589800443459,"fuels":[0,0,1310,0,430,0,0,0,2570]},{"year":2001,"domestic":4810,"demand":4980,"imports":170,"renewableShare":59.45945945945946,"importShare":3.4136546184738954,"fuels":[0,0,2380,0,480,0,0,0,1950]},{"year":2002,"domestic":5150,"demand":5370,"imports":220,"renewableShare":76.69902912621359,"importShare":4.0968342644320295,"fuels":[0,0,3090,470,390,0,0,0,1200]},{"year":2003,"domestic":5480,"demand":5670,"imports":190,"renewableShare":81.93430656934306,"importShare":3.3509700176366843,"fuels":[0,0,3230,470,790,0,0,0,990]},{"year":2004,"domestic":6160,"demand":6320,"imports":160,"renewableShare":70.45454545454545,"importShare":2.5316455696202533,"fuels":[0,0,2840,470,1030,0,0,0,1820]},{"year":2005,"domestic":6700,"demand":6700,"imports":0,"renewableShare":66.71641791044776,"importShare":0.0,"fuels":[0,0,3000,470,1000,0,0,0,2230]},{"year":2006,"domestic":7510,"demand":7470,"imports":-40,"renewableShare":62.84953395472703,"importShare":-0.535475234270415,"fuels":[0,0,3240,470,1010,0,0,0,2790]},{"year":2007,"domestic":6670,"demand":6630,"imports":-40,"renewableShare":74.06296851574213,"importShare":-0.6033182503770739,"fuels":[0,0,3450,470,1020,0,0,0,1730]},{"year":2008,"domestic":6150,"demand":6130,"imports":-20,"renewableShare":72.6829268292683,"importShare":-0.3262642740619902,"fuels":[0,0,2820,470,1180,0,0,0,1680]},{"year":2009,"domestic":6550,"demand":6560,"imports":10,"renewableShare":60.61068702290076,"importShare":0.1524390243902439,"fuels":[0,10,2150,470,1340,0,0,0,2580]},{"year":2010,"domestic":7160,"demand":7160,"imports":0,"renewableShare":74.44134078212291,"importShare":0.0,"fuels":[0,20,3390,470,1450,0,0,0,1830]},{"year":2011,"domestic":7830,"demand":7830,"imports":0,"renewableShare":69.22094508301404,"importShare":0.0,"fuels":[10,20,3420,470,1500,0,0,0,2410]},{"year":2012,"domestic":8170,"demand":8180,"imports":10,"renewableShare":77.47858017135863,"importShare":0.12224938875305623,"fuels":[10,10,4260,470,1580,0,0,0,1840]},{"year":2013,"domestic":8080,"demand":8080,"imports":0,"renewableShare":78.34158415841584,"importShare":0.0,"fuels":[30,10,3910,470,1910,0,0,0,1750]},{"year":2014,"domestic":9200,"demand":9330,"imports":130,"renewableShare":76.41304347826087,"importShare":1.3933547695605573,"fuels":[50,20,3280,470,3210,0,0,0,2170]},{"year":2015,"domestic":9810,"demand":9820,"imports":10,"renewableShare":89.80632008154944,"importShare":0.10183299389002037,"fuels":[50,60,3750,470,4480,0,0,0,1000]},{"year":2016,"domestic":9680,"demand":9730,"imports":50,"renewableShare":89.25619834710744,"importShare":0.513874614594039,"fuels":[60,60,3310,520,4690,0,0,0,1040]},{"year":2017,"domestic":10830,"demand":11050,"imports":220,"renewableShare":80.88642659279779,"importShare":1.990950226244344,"fuels":[70,60,3170,700,4760,0,0,0,2070]},{"year":2018,"domestic":11300,"demand":11390,"imports":90,"renewableShare":86.28318584070796,"importShare":0.7901668129938543,"fuels":[90,380,3990,160,5130,0,0,0,1550]},{"year":2019,"domestic":11809,"demand":12009,"imports":200,"renewableShare":88.90676602591245,"importShare":1.6654176034640686,"fuels":[339,1560,3210,150,5240,0,0,0,1310]},{"year":2020,"domestic":12074,"demand":12194,"imports":120,"renewableShare":93.78830544972668,"importShare":0.9840905363293423,"fuels":[484,1330,4230,220,5060,0,0,0,750]},{"year":2021,"domestic":12898,"demand":13168,"imports":270,"renewableShare":90.23104357264693,"importShare":2.0504252733900366,"fuels":[688,1990,3670,250,5040,0,0,0,1260]},{"year":2022,"domestic":13569,"demand":13869,"imports":300,"renewableShare":88.35581103987029,"importShare":2.1630975556997623,"fuels":[1029,2140,3040,260,5520,0,0,0,1580]},{"year":2023,"domestic":13554,"demand":14444,"imports":890,"renewableShare":90.33495647041464,"importShare":6.161728053170867,"fuels":[1334,2010,2670,200,6030,0,0,0,1310]},{"year":2024,"domestic":14129,"demand":15619,"imports":1490,"renewableShare":92.00226484535352,"importShare":9.539663230680581,"fuels":[1529,2170,3100,200,6000,0,0,0,1130]},{"year":2025,"domestic":15303,"demand":16828,"imports":1524,"renewableShare":90.86453636541854,"importShare":9.056334680294746,"fuels":[1928,2321,2932,283,6442,0,0,0,1398]}]}</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("snapshot").textContent);
+const byYear = new Map(data.years.map(row => [row.year, row]));
+const allYears = [...byYear.keys()];
+const from = document.getElementById("from");
+const to = document.getElementById("to");
+const element = id => document.getElementById(id);
+const value = (raw, decimals = 3) => (raw / 1000).toFixed(decimals);
+const signed = raw => (raw > 0 ? "+" : "") + value(raw);
+const pct = raw => raw.toFixed(1) + "%";
+const point = number => number.toFixed(2);
+const escapeText = s => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const option = year => '<option value="' + year + '">' + year + '</option>';
+const svgText = (x,y,label,anchor="start",size=11) =>
+  '<text x="' + x + '" y="' + y + '" text-anchor="' + anchor + '" fill="#526960" font-size="' + size + '">' + escapeText(label) + '</text>';
+const svgLine = (x1,y1,x2,y2,color) =>
+  '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '"/>';
+const svgStart = (width,height,label) =>
+  '<svg viewBox="0 0 ' + width + ' ' + height + '" role="img" aria-label="' + escapeText(label) + '" xmlns="http://www.w3.org/2000/svg">';
+const circle = (x,y,color,description) =>
+  '<circle cx="' + point(x) + '" cy="' + point(y) + '" r="4" fill="' + color + '" stroke="white" stroke-width="1.5"><title>' + escapeText(description) + '</title></circle>';
+
+function drawTrend(start, end) {
+  const left=40, right=542, top=16, base=202;
+  const step=5000;
+  const max=Math.ceil(Math.max(...data.years.map(row => Math.max(row.demand,row.domestic)))/step)*step;
+  const x=year => left + (year-allYears[0])/(allYears.at(-1)-allYears[0])*(right-left);
+  const y=energy => base-energy/max*(base-top);
+  let svg = svgStart(554,231,"Trend chart of domestic generation and implied demand across all available years") +
+    '<rect x="' + x(start.year) + '" y="' + top + '" width="' + (x(end.year)-x(start.year)) + '" height="' + (base-top) + '" fill="#e4efdd"/>';
+  for (let tick=0;tick<=max;tick+=step) {
+    svg+=svgLine(left,y(tick),right,y(tick),"#dbe4da") + svgText(left-9,y(tick)+3,value(tick,0),"end");
+  }
+  const labelYear = [...new Set([allYears[0],...allYears.filter(year => year%5===0 && allYears.at(-1)-year>=3),allYears.at(-1)])];
+  for (const year of labelYear) svg+=svgText(x(year),base+19,year,"middle");
+  for (const [key,color,label] of [["demand","#9e553a","Demand"],["domestic","#21765f","Generation"]]) {
+    const points=data.years.map(row=>point(x(row.year))+","+point(y(row[key]))).join(" ");
+    svg+='<polyline points="' + points + '" fill="none" stroke="' + color + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+    for (const row of [start,end]) svg+=circle(x(row.year),y(row[key]),color,label + " " + row.year + ": " + value(row[key]) + " TWh");
+  }
+  element("trend").innerHTML=svg+"</svg>";
+}
+
+function drawChanges(drivers) {
+  const left=129, right=444, top=26, rowHeight=25, bottom=top+rowHeight*drivers.length;
+  const axisMagnitude=Math.max(1,...drivers.map(row=>Math.abs(row.delta)));
+  const extent= Math.ceil(axisMagnitude/500)*500;
+  const x=change=>left+(change+extent)/(2*extent)*(right-left);
+  let svg=svgStart(478,bottom+29,"Diverging chart of domestic generation changes by source");
+  for (const tick of [-extent,-extent/2,0,extent/2,extent]) {
+    svg+=svgLine(x(tick),top-12,x(tick),bottom,"#dbe4da")+svgText(x(tick),bottom+18,value(tick,2),"middle");
+  }
+  drivers.forEach((row,index)=>{
+    const y=top+rowHeight*index;
+    const end=x(row.delta);
+    const start=Math.min(x(0),end);
+    const width=Math.abs(end-x(0));
+    const positive=row.delta>=0;
+    svg+=svgText(left-9,y+4,row.name,"end");
+    if (row.delta!==0) {
+      svg+='<rect x="' + point(start) + '" y="' + (y-6) + '" width="' + point(width) + '" height="12" rx="3" fill="' + (positive?"#21765f":"#a24b30") + '"><title>' + escapeText(row.name + ": " + signed(row.delta) + " TWh") + '</title></rect>';
+    }
+    if (width>=53) {
+      const labelX = positive ? end-5 : end+5;
+      svg+='<text x="' + labelX + '" y="' + (y+3) + '" text-anchor="' + (positive?"end":"start") + '" fill="white" font-size="10">' + signed(row.delta) + '</text>';
+    } else {
+      svg+=svgText(end+(positive?5:-5),y+3,signed(row.delta),positive?"start":"end",10);
+    }
+  });
+  element("changes").innerHTML=svg+"</svg>";
+}
+
+function render() {
+  const start=byYear.get(Number(from.value)), end=byYear.get(Number(to.value));
+  const demand=end.demand-start.demand;
+  const generation=end.domestic-start.domestic;
+  const imports=end.imports-start.imports;
+  const residual=demand-generation-imports;
+  element("window").textContent=start.year + " to " + end.year + " · Calendar years";
+  const metrics=[
+    ["Domestic generation",value(end.domestic)+" TWh",signed(generation)+" TWh since "+start.year],
+    ["Renewable share",pct(end.renewableShare),"Of domestic generation"],
+    ["Implied demand",value(end.demand)+" TWh",signed(demand)+" TWh since "+start.year],
+    ["Net imports",value(end.imports)+" TWh",pct(end.importShare)+" of implied demand"]
+  ];
+  element("metrics").innerHTML=metrics.map(([label,amount,detail])=>
+    '<article class="metric"><p>'+label+'</p><strong>'+amount+'</strong><small>'+detail+'</small></article>').join("");
+  drawTrend(start,end);
+  const balanceNote=residual===0 ? "The displayed components reconcile." : "The change in the display residual is " + signed(residual) + " TWh.";
+  element("balance").innerHTML='<p>Implied demand changed by <strong>'+signed(demand)+' TWh</strong>. '+balanceNote+'</p>'+
+    '<div class="stats"><div><span>Domestic generation</span><strong>'+signed(generation)+' TWh</strong></div>'+
+    '<div><span>Net imports</span><strong>'+signed(imports)+' TWh</strong></div></div>';
+  const drivers=data.fuels.map((name,index)=>({name,start:start.fuels[index],end:end.fuels[index],delta:end.fuels[index]-start.fuels[index]}))
+    .sort((a,b)=>b.delta-a.delta || a.name.localeCompare(b.name));
+  drawChanges(drivers);
+  const strongest=drivers[0], weakest=drivers.at(-1);
+  const addition=strongest.delta>0 ? strongest.name + " added the most (" + signed(strongest.delta) + " TWh)." : "None of the tracked sources increased.";
+  const fall=weakest.delta<0 ? " " + weakest.name + " fell most (" + signed(weakest.delta) + " TWh)." : "";
+  element("driver").textContent=addition+fall;
+  element("values").innerHTML='<table><thead><tr><th scope="col">Source</th><th scope="col">'+start.year+
+    ' (TWh)</th><th scope="col">'+end.year+' (TWh)</th><th scope="col">Change (TWh)</th></tr></thead><tbody>'+
+    drivers.map(row=>'<tr><th scope="row">'+escapeText(row.name)+'</th><td>'+value(row.start)+'</td><td>'+value(row.end)+'</td><td>'+signed(row.delta)+'</td></tr>').join("")+
+    '</tbody></table>';
+}
+
+function updateEndYears(preferred) {
+  const options=allYears.filter(year=>year>Number(from.value));
+  to.innerHTML=options.map(option).join("");
+  to.value=options.includes(preferred)? preferred:options[0];
+}
+element("source").textContent="Ember annual data · " + allYears[0] + " to " + allYears.at(-1) + " · Release " + data.release;
+from.innerHTML=allYears.slice(0,-1).map(option).join("");
+from.value=data.from;
+updateEndYears(data.to);
+from.addEventListener("change",()=>{updateEndYears(Number(to.value));render();});
+to.addEventListener("change",render);
+render();
+</script>
+</body>
+</html>
